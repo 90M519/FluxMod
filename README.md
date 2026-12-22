@@ -20,8 +20,8 @@ FluxMod is a **Moderation Based** Discord bot made with Python. It is strictly *
 `/removerole @user @role`
 
 ## Contact
--Github: 
+- Github: 
 [@90M519](https://github.com/90M519)
 
--Discord:
+- Discord:
 @90M519
