@@ -4,14 +4,22 @@ FluxMod is a **Moderation Based** Discord bot made with Python. It is really sim
 ## Moderation Commands
 
 `/ban @user`
+
 `/kick @user {reason}`
+
 `/mute @user {duration} {reason}`
+
 `/unmute @user`
+
 `/lockchannel #channel`
+
 `/unlockchannel #channel`
+
 `/addrole @user @role`
+
 `/removerole @user @role`
 
 ## Contact
 Github:
+
 Discord:
