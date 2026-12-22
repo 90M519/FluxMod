@@ -3,21 +3,21 @@ FluxMod is a **Moderation Based** Discord bot made with Python. It is strictly *
 
 ## Moderation Commands
 
-`/ban @user`
+- `/ban @user`
 
-`/kick @user {reason}`
+- `/kick @user {reason}`
 
-`/mute @user {duration} {reason}`
+- `/mute @user {duration} {reason}`
 
-`/unmute @user`
+- `/unmute @user`
 
-`/lockchannel #channel`
+- `/lockchannel #channel`
 
-`/unlockchannel #channel`
+- `/unlockchannel #channel`
 
-`/addrole @user @role`
+- `/addrole @user @role`
 
-`/removerole @user @role`
+- `/removerole @user @role`
 
 ## Contact
 - Github: 
