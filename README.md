@@ -27,7 +27,7 @@ Currently working Togglable and Moderation commands. These commands requires spe
 
 - `/removerole @user @role`
 
-More commands could be added in **future** version updates
+**More commands could be added in future version updates.**
 
 ## Contact
 - Github: 
