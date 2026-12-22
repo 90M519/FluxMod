@@ -1,6 +1,11 @@
 # FluxMod Discord Bot
 FluxMod is a **Moderation Based** Discord bot made with Python. It is strictly **__limited to moderation commands only__.**
 
+##Toggle Commands
+
+- `/enable {command}`
+- `/disable {command}`
+
 ## Moderation Commands
 
 - `/ban @user`
