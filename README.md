@@ -1,5 +1,5 @@
 # FluxMod
-FluxMod is a **Moderation Based** Discord bot made with Python. It is really simple and yet it does moderation tasks flawlessly.
+FluxMod is a **Moderation Based** Discord bot made with Python. It is strictly **limited to moderation commands only.**
 
 ## Moderation Commands
 
@@ -20,6 +20,7 @@ FluxMod is a **Moderation Based** Discord bot made with Python. It is really sim
 `/removerole @user @role`
 
 ## Contact
-Github:
+-Github: 
+[@90M519](https://github.com/90M519)
 
-Discord:
+-Discord:@90M519
